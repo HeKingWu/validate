@@ -14,7 +14,8 @@
     }
   },
   "scripts": {
-    "build": "vite build"
+    "build": "vite build",
+    "release": "pnpm build && pnpm version patch && pnpm publish --access public"
   },
   "keywords": [
     "validate",
